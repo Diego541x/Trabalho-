@@ -1,0 +1,61 @@
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Banner inicial */
+.banner-restart {
+    background: linear-gradient(135deg, #ff5fa2, #3cafff);
+    height: 100vh;
+    flex-direction: column;
+}
+
+.banner-img {
+    max-width: 600px;
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Seções coloridas */
+.bg-pink {
+    background-color: #ff5fa2;
+}
+
+.bg-yellow {
+    background-color: #ffdd59;
+}
+
+.bg-blue {
+    background-color: #3cafff;
+}
+
+/* Galeria */
+.galeria-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.galeria-img:hover {
+    transform: scale(1.05);
+}
+
+/* Curiosidades */
+.curiosidade-card {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer-restart i {
+    font-size: 1.5rem;
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.footer-restart i:hover {
+    transform: scale(1.2);
+}
